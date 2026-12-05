@@ -187,7 +187,7 @@ wheels = [
 [[package]]
 name = "api"
 version = "0.1.0"
-source = { editable = "python/api" }
+source = { editable = "packages/api" }
 dependencies = [
     { name = "fastapi", extra = ["standard"] },
     { name = "shared" },
@@ -196,13 +196,13 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = ">=0.165.0,<0.166.0" },
-    { name = "shared", editable = "python/shared" },
+    { name = "shared", editable = "packages/shared" },
 ]
 
 [[package]]
 name = "app"
 version = "0.1.0"
-source = { editable = "python/app" }
+source = { editable = "packages/app" }
 dependencies = [
     { name = "nicegui" },
 ]
@@ -1801,7 +1801,7 @@ wheels = [
 [[package]]
 name = "shared"
 version = "0.1.0"
-source = { editable = "python/shared" }
+source = { editable = "packages/shared" }
 
 [[package]]
 name = "shellingham"
