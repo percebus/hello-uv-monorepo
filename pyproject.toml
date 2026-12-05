@@ -22,3 +22,14 @@ members = [
     "python/api",
     "python/shared",
 ]
+
+[dependency-groups]
+cli = [
+    "pyright>=1.1.414,<2.0",
+    "ruff>=0.17.6,<0.18.0",
+]
+dev = [
+    "pyhamcrest>=2.1.0,<3.0",
+    "pytest-cov>=7.1.0,<8.0",
+    "pytest>=9.2.0,<10.0",
+]
