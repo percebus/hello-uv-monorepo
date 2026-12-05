@@ -1,0 +1,24 @@
+[project]
+name = "hello-uv-monorepo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "percebus", email = "5483088+percebus@users.noreply.github.com" }
+]
+requires-python = ">=3.14,<4.0"
+dependencies = []
+
+[project.scripts]
+hello-uv-monorepo = "hello_uv_monorepo:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "python/app",
+    "python/api",
+    "python/shared",
+]
