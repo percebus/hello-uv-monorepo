@@ -1,1 +1,1 @@
-include = "${POE_GIT_DIR}/shared_tasks.toml"
+include = "../../shared_tasks.toml"
