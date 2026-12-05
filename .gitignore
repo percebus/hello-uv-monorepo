@@ -1,8 +1,4 @@
 
-# pytest
-test*.xml
-test-results.xml
-
 
 ##################################
 ### VisualStudioCode.gitignore ### SRC: https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
